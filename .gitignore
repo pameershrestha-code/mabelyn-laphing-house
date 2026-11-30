@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Production & Cloudflare build output
+dist/
+.cloudflare/
+.wrangler/
+
+# Environment & secrets
+.env*
+.dev.vars*
+*.local
+*.pem
+*.key
+*.p12
+*.enc
+secrets/
+
+# Logs & caches
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.vite/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

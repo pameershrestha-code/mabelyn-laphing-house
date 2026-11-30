@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #16110E;
+  --color-espresso-soft: #211915;
+  --color-espresso-card: #271E19;
+  --color-cream: #FAF6F0;
+  --color-cream-card: #FFFDF9;
+  --color-cream-muted: #F2EAE0;
+  --color-terracotta: #C84B31;
+  --color-terracotta-dark: #A93B24;
+  --color-amber: #E69F38;
+  --color-amber-soft: #F3BC66;
+  --color-ink: #1E1713;
+  --color-ink-muted: #65574E;
+  --color-line: #E6DDD1;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #16110E;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari);
+}
+
+/* Clean hidden scrollbar for horizontal category tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle paper grain overlay for warm rustic craft */
+.warm-grain {
+  background-image: radial-gradient(rgba(30, 23, 19, 0.035) 1px, transparent 0);
+  background-size: 20px 20px;
+}
